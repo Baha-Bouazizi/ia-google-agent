@@ -1,4 +1,3 @@
-# app.py – 100% fonctionnel novembre 2025
 import streamlit as st
 from langgraph.prebuilt import create_react_agent
 from langchain_huggingface import HuggingFaceEndpoint, ChatHuggingFace
@@ -7,8 +6,7 @@ from langchain_community.tools import GoogleSerperRun
 from langchain_core.messages import HumanMessage
 import os
 
-# CLÉS CORRIGÉES (c’est ça qui manquait)
-os.environ["HUGGINGFACEHUB_API_TOKEN"] = ""  # TOKEN pas KEY
+os.environ["HUGGINGFACEHUB_API_TOKEN"] = ""  
 os.environ["SERPER_API_KEY"] = ""
 
 st.set_page_config(page_title="Agent Google IA 2025", page_icon="brain")
